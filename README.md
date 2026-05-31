@@ -1,16 +1,17 @@
-## Hi there 👋
+## Santono Majumder
 
-<!--
-**santono-majumder/santono-majumder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Urban Planning student at KUET, with a growing interest in how 
+geospatial data and machine learning can be applied to real-world 
+spatial problems.
 
-Here are some ideas to get you started:
+Currently learning and exploring:
+- Geospatial AI and spatial data analysis
+- Remote sensing and Earth observation data
+- Self-supervised learning applied to satellite imagery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools I work with:
+Python · QGIS · Google Earth Engine · scikit-learn
+
+Still learning, still building.
+
+📍 Khulna, Bangladesh · www.linkedin.com/in/santono-majumder
